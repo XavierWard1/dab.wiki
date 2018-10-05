@@ -1,1 +1,1 @@
-god is dead
+help
